@@ -1,7 +1,7 @@
 {
-  "lastRunUtc": "2026-12-05T01:02:20Z",
-  "runId": "47458603656",
+  "lastRunUtc": "2026-12-06T00:12:28Z",
+  "runId": "47586470127",
   "result": "success",
   "giteePushed": "true",
-  "sha256": { "pro.txt": "7d0af3a09dd52144b47f7c342e71238ed6d845c8f6878e9b109dd0f367912c30", "pro-onlydomains.txt": "9434aa97e9af53b40d64c5a4623d9fa04a414e01faa29391242b8ae4d3eb30c3" }
+  "sha256": { "pro.txt": "b7edd0900655569cb4146f8c85f8c2463ceb053667c65fbe9c0e9edbfc722c11", "pro-onlydomains.txt": "fa1292a051f65e84647e3c93a5ed7080495a08628cf46c57f4de980cc6bbe04f" }
 }
